@@ -1,0 +1,507 @@
+{
+ "default_policy": "capped_value",
+ "holdout": {
+  "0.35": {
+   "bandit": {
+    "accepted_loans": 2078,
+    "amount_lent": 23498500,
+    "decline_all_score": 95.58675491057174,
+    "loss_pct_of_lent": 31.313700874523906,
+    "offer_rate": 0.82625,
+    "profit": -6919150,
+    "score": 68.34687555239381
+   },
+   "capped_value": {
+    "accepted_loans": 334,
+    "amount_lent": 2047520,
+    "decline_all_score": 95.58675491057174,
+    "loss_pct_of_lent": 2.836602328670782,
+    "offer_rate": 0.48875,
+    "profit": 38488,
+    "score": 95.73827763760289
+   },
+   "ladder": {
+    "accepted_loans": 3764,
+    "amount_lent": 56556400,
+    "decline_all_score": 95.58675491057174,
+    "loss_pct_of_lent": 43.572964332949056,
+    "offer_rate": 1.0,
+    "profit": -24279810,
+    "score": 0.0
+   },
+   "risk_based": {
+    "accepted_loans": 3023,
+    "amount_lent": 41449090,
+    "decline_all_score": 95.58675491057174,
+    "loss_pct_of_lent": 41.44246592627245,
+    "offer_rate": 0.96925,
+    "profit": -16822823,
+    "score": 29.357280338697862
+   },
+   "value_based": {
+    "accepted_loans": 2676,
+    "amount_lent": 32583140,
+    "decline_all_score": 95.58675491057174,
+    "loss_pct_of_lent": 36.55049820244458,
+    "offer_rate": 0.96925,
+    "profit": -11471073,
+    "score": 50.426490336331796
+   }
+  },
+  "0.5": {
+   "bandit": {
+    "accepted_loans": 2078,
+    "amount_lent": 23498500,
+    "decline_all_score": 89.52758063176573,
+    "loss_pct_of_lent": 12.733791518607571,
+    "offer_rate": 0.82625,
+    "profit": -2116550,
+    "score": 79.00155014703272
+   },
+   "capped_value": {
+    "accepted_loans": 334,
+    "amount_lent": 2047520,
+    "decline_all_score": 89.52758063176573,
+    "loss_pct_of_lent": 0.0,
+    "offer_rate": 0.48875,
+    "profit": 102376,
+    "score": 90.03671714963917
+   },
+   "ladder": {
+    "accepted_loans": 3764,
+    "amount_lent": 56556400,
+    "decline_all_score": 89.52758063176573,
+    "loss_pct_of_lent": 33.48197551470744,
+    "offer_rate": 1.0,
+    "profit": -18002000,
+    "score": 0.0
+   },
+   "risk_based": {
+    "accepted_loans": 3023,
+    "amount_lent": 41449090,
+    "decline_all_score": 89.52758063176573,
+    "loss_pct_of_lent": 25.27486128163489,
+    "offer_rate": 0.96925,
+    "profit": -9451366,
+    "score": 42.52403175488878
+   },
+   "value_based": {
+    "accepted_loans": 2676,
+    "amount_lent": 32583140,
+    "decline_all_score": 89.52758063176573,
+    "loss_pct_of_lent": 18.283689048998962,
+    "offer_rate": 0.96925,
+    "profit": -4923983,
+    "score": 65.03961901294872
+   }
+  },
+  "0.7": {
+   "bandit": {
+    "accepted_loans": 2078,
+    "amount_lent": 23498500,
+    "decline_all_score": 75.66939274974732,
+    "loss_pct_of_lent": 2.8618848011575206,
+    "offer_rate": 0.82625,
+    "profit": 435175,
+    "score": 78.8101681226907
+   },
+   "capped_value": {
+    "accepted_loans": 334,
+    "amount_lent": 2047520,
+    "decline_all_score": 75.66939274974732,
+    "loss_pct_of_lent": 0.0,
+    "offer_rate": 0.48875,
+    "profit": 102376,
+    "score": 76.40826795990519
+   },
+   "ladder": {
+    "accepted_loans": 3764,
+    "amount_lent": 56556400,
+    "decline_all_score": 75.66939274974732,
+    "loss_pct_of_lent": 21.398285605165817,
+    "offer_rate": 1.0,
+    "profit": -10484490,
+    "score": 0.0
+   },
+   "risk_based": {
+    "accepted_loans": 3023,
+    "amount_lent": 41449090,
+    "decline_all_score": 75.66939274974732,
+    "loss_pct_of_lent": 10.212516125203232,
+    "offer_rate": 0.96925,
+    "profit": -2583840,
+    "score": 57.02112242257764
+   },
+   "value_based": {
+    "accepted_loans": 2676,
+    "amount_lent": 32583140,
+    "decline_all_score": 75.66939274974732,
+    "loss_pct_of_lent": 5.189555088920221,
+    "offer_rate": 0.96925,
+    "profit": -230855,
+    "score": 74.00324993657824
+   }
+  },
+  "1.0": {
+   "bandit": {
+    "accepted_loans": 2078,
+    "amount_lent": 23498500,
+    "decline_all_score": 41.620085353879546,
+    "loss_pct_of_lent": 0.3223610017660702,
+    "offer_rate": 0.82625,
+    "profit": 1091600,
+    "score": 54.03974610008318
+   },
+   "capped_value": {
+    "accepted_loans": 334,
+    "amount_lent": 2047520,
+    "decline_all_score": 41.620085353879546,
+    "loss_pct_of_lent": 0.0,
+    "offer_rate": 0.48875,
+    "profit": 102376,
+    "score": 42.784866581942346
+   },
+   "ladder": {
+    "accepted_loans": 3764,
+    "amount_lent": 56556400,
+    "decline_all_score": 41.620085353879546,
+    "loss_pct_of_lent": 10.42552213365773,
+    "offer_rate": 1.0,
+    "profit": -3658110,
+    "score": 0.0
+   },
+   "risk_based": {
+    "accepted_loans": 3023,
+    "amount_lent": 41449090,
+    "decline_all_score": 41.620085353879546,
+    "loss_pct_of_lent": 2.1607832644818017,
+    "offer_rate": 0.96925,
+    "profit": 1087267,
+    "score": 53.990447465039836
+   },
+   "value_based": {
+    "accepted_loans": 2676,
+    "amount_lent": 32583140,
+    "decline_all_score": 41.620085353879546,
+    "loss_pct_of_lent": 0.9176525037181806,
+    "offer_rate": 0.96925,
+    "profit": 1300257,
+    "score": 56.41373762840912
+   }
+  }
+ },
+ "public_anchor": {
+  "fitted_capacity": 1.33,
+  "fitted_default_rate": 0.08167689311827164,
+  "public_default_rate": 0.0807,
+  "simulator_default_rate": 0.16379468714406442
+ },
+ "risk_test": {
+  "auc": 0.9017169226633084,
+  "brier": 0.08666668507813334,
+  "calibration": [
+   [
+    0.44125565964985947,
+    0.36
+   ],
+   [
+    0.860051480490521,
+    0.8127272727272727
+   ],
+   [
+    0.9539248153012322,
+    0.9436363636363636
+   ],
+   [
+    0.9823730391853486,
+    0.9781818181818182
+   ],
+   [
+    0.9951384135316027,
+    0.9909255898366606
+   ]
+  ],
+  "first_day": "2023-07-01",
+  "last_day": "2025-12-31",
+  "n": 2751,
+  "n_calibration": 2766,
+  "n_train": 10916,
+  "repaid_rate": 0.8171573973100691
+ },
+ "rule": {
+  "late_limit": 0,
+  "step_first": 0.6,
+  "step_repeat": 0.8
+ },
+ "rules_qualified": 1,
+ "rules_searched": 64,
+ "selection_bias": {
+  "repaid_rate_booked": 0.8362053128559356,
+  "repaid_rate_turned_down": 0.909598087213936
+ },
+ "test_cases": {
+  "bandit": {
+   "accepted_loans": 44,
+   "amount_lent": 424500,
+   "decline_all_score": 92.89452387375235,
+   "loss_pct_of_lent": 11.955241460541814,
+   "offer_rate": 0.82,
+   "profit": -34600,
+   "score": 85.42756946317778
+  },
+  "capped_value": {
+   "accepted_loans": 0,
+   "amount_lent": 0,
+   "decline_all_score": 92.89452387375235,
+   "loss_pct_of_lent": 0.0,
+   "offer_rate": 0.11,
+   "profit": 0,
+   "score": 92.89452387375235
+  },
+  "ladder": {
+   "accepted_loans": 97,
+   "amount_lent": 1252500,
+   "decline_all_score": 92.89452387375235,
+   "loss_pct_of_lent": 35.78842315369261,
+   "offer_rate": 1.0,
+   "profit": -430450,
+   "score": 0.0
+  },
+  "risk_based": {
+   "accepted_loans": 64,
+   "amount_lent": 716000,
+   "decline_all_score": 92.89452387375235,
+   "loss_pct_of_lent": 20.460893854748605,
+   "offer_rate": 0.94,
+   "profit": -125350,
+   "score": 65.84299973024008
+  },
+  "value_based": {
+   "accepted_loans": 56,
+   "amount_lent": 583000,
+   "decline_all_score": 92.89452387375235,
+   "loss_pct_of_lent": 16.552315608919383,
+   "offer_rate": 0.94,
+   "profit": -77000,
+   "score": 76.27731319125978
+  }
+ },
+ "tradeoff": [
+  {
+   "results": {
+    "0.35": {
+     "accepted_loans": 334,
+     "amount_lent": 2047520,
+     "decline_all_score": 95.58675491057174,
+     "loss_pct_of_lent": 2.836602328670782,
+     "offer_rate": 0.48875,
+     "profit": 38488,
+     "score": 95.73827763760289
+    },
+    "0.5": {
+     "accepted_loans": 334,
+     "amount_lent": 2047520,
+     "decline_all_score": 89.52758063176573,
+     "loss_pct_of_lent": 0.0,
+     "offer_rate": 0.48875,
+     "profit": 102376,
+     "score": 90.03671714963917
+    },
+    "0.7": {
+     "accepted_loans": 334,
+     "amount_lent": 2047520,
+     "decline_all_score": 75.66939274974732,
+     "loss_pct_of_lent": 0.0,
+     "offer_rate": 0.48875,
+     "profit": 102376,
+     "score": 76.40826795990519
+    },
+    "1.0": {
+     "accepted_loans": 334,
+     "amount_lent": 2047520,
+     "decline_all_score": 41.620085353879546,
+     "loss_pct_of_lent": 0.0,
+     "offer_rate": 0.48875,
+     "profit": 102376,
+     "score": 42.784866581942346
+    },
+    "test_cases": {
+     "accepted_loans": 0,
+     "amount_lent": 0,
+     "decline_all_score": 92.89452387375235,
+     "loss_pct_of_lent": 0.0,
+     "offer_rate": 0.11,
+     "profit": 0,
+     "score": 92.89452387375235
+    }
+   },
+   "rule": [
+    0.6,
+    0.8,
+    0
+   ]
+  },
+  {
+   "results": {
+    "0.35": {
+     "accepted_loans": 900,
+     "amount_lent": 7002900,
+     "decline_all_score": 95.58675491057174,
+     "loss_pct_of_lent": 11.210355709777378,
+     "offer_rate": 0.65925,
+     "profit": -513410,
+     "score": 93.56552015467223
+    },
+    "0.5": {
+     "accepted_loans": 900,
+     "amount_lent": 7002900,
+     "decline_all_score": 89.52758063176573,
+     "loss_pct_of_lent": 3.2944922817689815,
+     "offer_rate": 0.65925,
+     "profit": 96364,
+     "score": 90.00681825980703
+    },
+    "0.7": {
+     "accepted_loans": 900,
+     "amount_lent": 7002900,
+     "decline_all_score": 75.66939274974732,
+     "loss_pct_of_lent": 0.475517285695926,
+     "offer_rate": 0.65925,
+     "profit": 313515,
+     "score": 77.93211508225342
+    },
+    "1.0": {
+     "accepted_loans": 900,
+     "amount_lent": 7002900,
+     "decline_all_score": 41.620085353879546,
+     "loss_pct_of_lent": 0.12566222564937382,
+     "offer_rate": 0.65925,
+     "profit": 340465,
+     "score": 45.49372019810474
+    },
+    "test_cases": {
+     "accepted_loans": 15,
+     "amount_lent": 139300,
+     "decline_all_score": 92.89452387375235,
+     "loss_pct_of_lent": 8.435032304379037,
+     "offer_rate": 0.65,
+     "profit": -5960,
+     "score": 91.60830860534125
+    }
+   },
+   "rule": [
+    0.8,
+    1.0,
+    7
+   ]
+  },
+  {
+   "results": {
+    "0.35": {
+     "accepted_loans": 1127,
+     "amount_lent": 10515445,
+     "decline_all_score": 95.58675491057174,
+     "loss_pct_of_lent": 17.736481908278726,
+     "offer_rate": 0.57125,
+     "profit": -1525805,
+     "score": 89.57984115467184
+    },
+    "0.5": {
+     "accepted_loans": 1127,
+     "amount_lent": 10515445,
+     "decline_all_score": 89.52758063176573,
+     "loss_pct_of_lent": 4.249106908932528,
+     "offer_rate": 0.57125,
+     "profit": 34278,
+     "score": 89.69805453314812
+    },
+    "0.7": {
+     "accepted_loans": 1127,
+     "amount_lent": 10515445,
+     "decline_all_score": 75.66939274974732,
+     "loss_pct_of_lent": 0.6365636451904794,
+     "offer_rate": 0.57125,
+     "profit": 452141,
+     "score": 78.93261632163907
+    },
+    "1.0": {
+     "accepted_loans": 1127,
+     "amount_lent": 10515445,
+     "decline_all_score": 41.620085353879546,
+     "loss_pct_of_lent": 0.11352348854470733,
+     "offer_rate": 0.57125,
+     "profit": 512641,
+     "score": 47.45264975896802
+    },
+    "test_cases": {
+     "accepted_loans": 24,
+     "amount_lent": 248750,
+     "decline_all_score": 92.89452387375235,
+     "loss_pct_of_lent": 7.914572864321608,
+     "offer_rate": 0.45,
+     "profit": -9219,
+     "score": 90.90504451038576
+    }
+   },
+   "rule": [
+    1.0,
+    1.25,
+    3
+   ]
+  },
+  {
+   "results": {
+    "0.35": {
+     "accepted_loans": 1547,
+     "amount_lent": 16960580,
+     "decline_all_score": 95.58675491057174,
+     "loss_pct_of_lent": 26.78679031023703,
+     "offer_rate": 0.57125,
+     "profit": -4149486,
+     "score": 79.250718776291
+    },
+    "0.5": {
+     "accepted_loans": 1547,
+     "amount_lent": 16960580,
+     "decline_all_score": 89.52758063176573,
+     "loss_pct_of_lent": 10.044851060517978,
+     "offer_rate": 0.57125,
+     "profit": -1026002,
+     "score": 84.4250630477671
+    },
+    "0.7": {
+     "accepted_loans": 1547,
+     "amount_lent": 16960580,
+     "decline_all_score": 75.66939274974732,
+     "loss_pct_of_lent": 1.4628037484567156,
+     "offer_rate": 0.57125,
+     "profit": 575119,
+     "score": 79.82018172363559
+    },
+    "1.0": {
+     "accepted_loans": 1547,
+     "amount_lent": 16960580,
+     "decline_all_score": 41.620085353879546,
+     "loss_pct_of_lent": 0.18793578993171223,
+     "offer_rate": 0.57125,
+     "profit": 812966,
+     "score": 50.869598113158176
+    },
+    "test_cases": {
+     "accepted_loans": 31,
+     "amount_lent": 350875,
+     "decline_all_score": 92.89452387375235,
+     "loss_pct_of_lent": 11.560384752404703,
+     "offer_rate": 0.45,
+     "profit": -27075,
+     "score": 87.05152414351227
+    }
+   },
+   "rule": [
+    1.25,
+    1.5,
+    3
+   ]
+  }
+ ]
+}

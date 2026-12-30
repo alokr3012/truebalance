@@ -1,0 +1,2 @@
+# Only for rebuilding report/memo.pdf and report/deck.pdf
+reportlab==5.1.3

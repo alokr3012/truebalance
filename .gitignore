@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+offers*.csv
+.venv/
+case_report.py
